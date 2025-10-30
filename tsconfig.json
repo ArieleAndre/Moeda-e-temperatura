@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    /* === Configurações essenciais === */
+    "target": "ES2020",                  // Define a versão do JS gerada
+    "module": "commonjs",                // Usa CommonJS (padrão do Node)
+    "rootDir": "./src",                  // Pasta onde estão os arquivos TS
+    "outDir": "./dist",                  // Pasta onde os JS compilados vão
+    "strict": true,                      // Habilita checagem rigorosa de tipos
+
+    /* === Suporte a Node e Express === */
+    "esModuleInterop": true,             // Permite importar módulos do Node com "import express from 'express'"
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+
+    /* === Mapeamento e depuração === */
+    "sourceMap": true,                   // Cria arquivos .map para debug
+    "declaration": false,                // Não precisa gerar arquivos .d.ts
+    "resolveJsonModule": true,           // Permite importar arquivos JSON
+    "moduleResolution": "node",          // Modo de resolução de módulos Node
+    "isolatedModules": true
+  },
+  "include": ["src"],                    // Onde estão seus arquivos TypeScript
+  "exclude": ["node_modules"]            // Ignora as dependências
+}
